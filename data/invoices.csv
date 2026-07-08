@@ -1,0 +1,31 @@
+﻿invoice_number;vendor;amount;due_date;status;owner;days_overdue
+INV-2026-1001;Acme Solutions Ltd.;€1,245.00;2026.06.12;Overdue;Alice;26
+INV-2026-1002;BluePeak Consulting;€3,890.50;2026.07.15;Open;Bob;0
+INV-2026-1003;Nova Supplies Inc.;€456.20;2026.05.28;Overdue;Carol;41
+INV-2026-1004;GreenTech Europe;€7,520.00;2026.07.20;Pending Approval;David;0
+INV-2026-1005;Orion Logistics;€985.75;2026.06.30;Paid;Emma;0
+INV-2026-1006;Apex Hardware;€12,430.90;2026.06.18;Overdue;Frank;20
+INV-2026-1007;Bright Office Kft.;€310.45;2026.07.08;Open;Grace;0
+INV-2026-1008;Delta Software GmbH;€5,899.00;2026.06.02;Overdue;Henry;36
+INV-2026-1009;Vertex Systems;€2,775.80;2026.07.25;Open;Irene;0
+INV-2026-1010;Northwind Services;€650.00;2026.05.15;Paid;Jack;0
+INV-2026-1011;Prime Industrial;€18,920.00;2026.06.05;Overdue;Kate;33
+INV-2026-1012;Sigma Electronics;€4,280.10;2026.07.17;Pending Approval;Liam;0
+INV-2026-1013;Urban Print Co.;€145.60;2026.06.09;Paid;Mia;0
+INV-2026-1014;Zenith Telecom;€2,198.00;2026.06.25;Overdue;Noah;13
+INV-2026-1015;CloudSphere Ltd.;€8,440.50;2026.07.30;Open;Olivia;0
+INV-2026-1016;Metro Cleaning;€590.00;2026.06.11;Paid;Peter;0
+INV-2026-1017;Quantum Parts;€9,710.80;2026.05.21;Overdue;Quinn;48
+INV-2026-1018;Everest Packaging;€1,375.20;2026.07.13;Open;Rachel;0
+INV-2026-1019;Horizon Energy;€14,280.00;2026.06.14;Overdue;Sam;24
+INV-2026-1020;Atlas Components;€775.95;2026.07.19;Pending Approval;Tina;0
+INV-2026-1021;Fusion Networks;€6,540.40;2026.06.07;Paid;Uma;0
+INV-2026-1022;SilverLine Media;€2,980.00;2026.06.22;Overdue;Victor;16
+INV-2026-1023;Baltic Freight;€11,605.70;2026.07.28;Open;Wendy;0
+INV-2026-1024;Alpine Foods;€432.90;2026.06.01;Paid;Xavier;0
+INV-2026-1025;Pixel Dynamics;€3,315.60;2026.06.16;Overdue;Yvonne;22
+INV-2026-1026;Core Security;€15,890.00;2026.07.11;Open;Zach;0
+INV-2026-1027;Elite Transport;€1,120.30;2026.05.26;Overdue;Alice;43
+INV-2026-1028;Sterling Office;€860.00;2026.07.21;Pending Approval;Bob;0
+INV-2026-1029;Oceanic Imports;€5,470.25;2026.06.10;Paid;Carol;0
+INV-2026-1030;Infinity Services;€2,640.90;2026.06.03;Overdue;David;35
