@@ -1,7 +1,11 @@
-# invoice-followup-tracker
+# Business Process Dashboard
 
-Goal: Build a small dashboard for tracking invoice approval and payment follow-up status.
+A Streamlit-based dashboard demonstrating invoice approval workflow tracking, SLA monitoring and business process visualization.
 
-Data: Synthetic invoice data, based on common finance/admin workflows.
+## Features
 
-Features: status overview, overdue items, responsible teams, email follow-up drafts.
+- Invoice overview
+- Overdue tracking
+- Owner workload
+- Status analytics
+- Business workflow visualization
